@@ -1,0 +1,6 @@
+# Statische Prüfung (läuft in GitHub Actions, lokal: `ruff check .`)
+target-version = "py312"
+
+[lint]
+# Syntaxfehler, Pyflakes (undefinierte Namen, ungenutzte Imports/Variablen) und nackte except:
+select = ["E9", "F", "E722"]

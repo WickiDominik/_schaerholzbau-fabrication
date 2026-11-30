@@ -1,0 +1,9 @@
+{
+  "_hinweis": "Zuordnung Schicht -> Elementnamen. Wird nur verwendet, wenn ein Bauteil keinen Elementbau-Layer hat. Vergleich ohne Gross-/Kleinschreibung. Ausgangslage: Dfab-Profil 'schaerholzbau standard'.",
+  "prefer_prefab_layer": true,
+  "names_by_layer": {
+    "0": ["BALKEN", "BRÜSTUNGSRIEGEL", "RÄHM", "SCHWELLE", "STURZ", "TRÄGER", "Wandhülle"],
+    "1": ["BEPLANKUNG"],
+    "2": ["MONTAGEBRETT"]
+  }
+}
