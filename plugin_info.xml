@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo>
+  <Version>0.1.0.0</Version>
+  <Date>2026-11-30</Date>
+  <Author>schaerholzbau AG</Author>
+  <Name>
+    <Text language="German">schaerholzbau Fabrication</Text>
+    <Text language="English">schaerholzbau Fabrication</Text>
+  </Name>
+  <Description>
+    <Text language="German"><![CDATA[3D-Masse für Elementbau als echte Geometrie setzen und für den Webviewer (BIMteam/WebGL) exportieren.]]></Text>
+    <Text language="English"><![CDATA[Places 3D dimensions as real geometry for element construction and exports them for web viewers.]]></Text>
+  </Description>
+</PluginInfo>
